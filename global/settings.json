@@ -1,7 +1,6 @@
 {
   "$schema": "https://json-schema.org/claude-code-settings.json",
   "permissions": {
-    "defaultMode": "acceptEdits",
     "allow": [
       "Read",
       "Glob",
@@ -24,23 +23,14 @@
       "Bash(cat*)",
       "Bash(pwd)",
       "Bash(find*)",
-      "Bash(grep*)"
-    ],
-    "ask": [
-      "Bash(git add*)",
-      "Bash(git commit*)",
-      "Bash(git push*)",
-      "Bash(git merge*)",
-      "Bash(git rebase*)",
-      "Bash(git reset*)",
-      "Bash(git checkout*)",
-      "Bash(npm install*)",
-      "Bash(npm uninstall*)",
-      "Bash(npm publish*)",
-      "Bash(npm update*)",
-      "Bash(npm run dev*)",
-      "Bash(npx create-*)",
-      "WebFetch"
+      "Bash(grep*)",
+      "mcp__plugin_playwright_playwright__browser_snapshot",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_type",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_resize",
+      "mcp__plugin_playwright_playwright__browser_take_screenshot",
+      "mcp__plugin_playwright_playwright__browser_wait_for"
     ],
     "deny": [
       "Read(./.env)",
@@ -60,8 +50,26 @@
       "Bash(wget * | sh*)",
       "Bash(sudo*)",
       "Bash(chmod 777*)"
-    ]
+    ],
+    "ask": [
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git push*)",
+      "Bash(git merge*)",
+      "Bash(git rebase*)",
+      "Bash(git reset*)",
+      "Bash(git checkout*)",
+      "Bash(npm install*)",
+      "Bash(npm uninstall*)",
+      "Bash(npm publish*)",
+      "Bash(npm update*)",
+      "Bash(npm run dev*)",
+      "Bash(npx create-*)",
+      "WebFetch"
+    ],
+    "defaultMode": "acceptEdits"
   },
+  "model": "sonnet",
   "hooks": {
     "PreToolUse": [
       {
@@ -109,5 +117,10 @@
         ]
       }
     ]
+  },
+  "enabledPlugins": {
+    "claude-md-management@claude-plugins-official": true,
+    "supabase@claude-plugins-official": true,
+    "context7@claude-plugins-official": true
   }
 }
