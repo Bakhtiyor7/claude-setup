@@ -13,6 +13,7 @@ BACKED_UP=0
 
 mkdir -p "$TARGET"
 chmod +x "$SOURCE"/hooks/*.sh
+chmod +x "$SOURCE"/statusline-command.sh
 
 link() {
   local src="$1" dst="$2"
@@ -30,13 +31,14 @@ link() {
 
 link "$SOURCE/CLAUDE.md" "$TARGET/CLAUDE.md"
 link "$SOURCE/settings.json" "$TARGET/settings.json"
+link "$SOURCE/statusline-command.sh" "$TARGET/statusline-command.sh"
 link "$SOURCE/hooks" "$TARGET/hooks"
 link "$SOURCE/agents" "$TARGET/agents"
 link "$SOURCE/commands" "$TARGET/commands"
 link "$SOURCE/skills" "$TARGET/skills"
 
 echo ""
-echo "Done. ~/.claude/{CLAUDE.md,settings.json,hooks,agents,commands,skills} now point into:"
+echo "Done. ~/.claude/{CLAUDE.md,settings.json,statusline-command.sh,hooks,agents,commands,skills} now point into:"
 echo "  $SOURCE"
 if [ "$BACKED_UP" = "1" ]; then
   echo "Anything that existed there before is backed up at: $BACKUP"

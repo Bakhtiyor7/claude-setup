@@ -125,5 +125,9 @@
     "claude-md-management@claude-plugins-official": true,
     "supabase@claude-plugins-official": true,
     "context7@claude-plugins-official": true
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash \"$HOME/.claude/statusline-command.sh\""
   }
 }
