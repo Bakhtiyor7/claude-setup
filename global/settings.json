@@ -67,9 +67,8 @@
       "Bash(npx create-*)",
       "WebFetch"
     ],
-    "defaultMode": "acceptEdits"
+    "defaultMode": "auto"
   },
-  "model": "sonnet",
   "env": {
     "CLAUDE_CODE_DISABLE_MOUSE": "1"
   },
@@ -122,10 +121,11 @@
     ]
   },
   "enabledPlugins": {
-    "claude-md-management@claude-plugins-official": true,
-    "supabase@claude-plugins-official": true,
-    "context7@claude-plugins-official": true
+    "claude-md-management@claude-plugins-official": false,
+    "supabase@claude-plugins-official": false,
+    "context7@claude-plugins-official": false
   },
+  "effortLevel": "high",
   "statusLine": {
     "type": "command",
     "command": "bash \"$HOME/.claude/statusline-command.sh\""
