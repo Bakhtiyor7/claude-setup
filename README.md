@@ -1,3 +1,7 @@
+> **Archived (2026-10-10).** Superseded by a private, agent-neutral `agent-workflow`
+> repo that installs the same rules into Claude Code, Codex, OpenCode, Gemini,
+> Cursor and Grok Build. Kept read-only for reference.
+
 # Claude Code setup — portable dotfiles
 
 A version-controlled `~/.claude/` config you can drop on any machine
